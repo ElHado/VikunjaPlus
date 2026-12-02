@@ -253,5 +253,10 @@
   "taskRescheduled": "Task rescheduled",
 
   "highPriorityChannel": "Highlight priority tasks",
-  "highPriorityChannelHelper": "Priority 4-5 tasks get their own notification channel and appear as banners on the lock screen"
+  "highPriorityChannelHelper": "Priority 4-5 tasks get their own notification channel and appear as banners on the lock screen",
+
+  "notificationSettings": "Notification settings",
+  "notificationSettingsHelper": "You can set a custom notification sound for the priority channel in the system settings.",
+
+  "quickAddHint": "Quick-add mode – tap + to create a task"
 }

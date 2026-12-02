@@ -253,5 +253,10 @@
   "taskRescheduled": "Aufgabe verschoben",
 
   "highPriorityChannel": "Prio-1-Benachrichtigungen hervorheben",
-  "highPriorityChannelHelper": "Aufgaben mit Priorität 4-5 bekommen einen eigenen Kanal und erscheinen als Banner auf dem Sperrbildschirm"
+  "highPriorityChannelHelper": "Aufgaben mit Priorität 4-5 bekommen einen eigenen Kanal und erscheinen als Banner auf dem Sperrbildschirm",
+
+  "notificationSettings": "Benachrichtigungs-Einstellungen",
+  "notificationSettingsHelper": "Du kannst unter Android → Apps → Vikunja+ einen eigenen Klingelton für den Prio-Kanal einstellen.",
+
+  "quickAddHint": "Schnell-Modus – Mit + neue Aufgabe erstellen"
 }

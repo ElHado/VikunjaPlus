@@ -271,6 +271,29 @@ class SettingsPageState extends ConsumerState<SettingsPage> {
                   ],
                 ),
               ),
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 16),
+                child: TextButton.icon(
+                  icon: Icon(Icons.notifications, size: 18),
+                  label: Text(l10n.notificationSettings),
+                  onPressed: () async {
+                    await openAppSettings();
+                  },
+                ),
+              ),
+              Padding(
+                padding: EdgeInsets.only(left: 16, right: 16, bottom: 4),
+                child: Text(
+                  '${l10n.notificationSettingsHelper}',
+                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                    color: Theme.of(context)
+                        .textTheme
+                        .bodySmall
+                        ?.color
+                        ?.withValues(alpha: 0.5),
+                  ),
+                ),
+              ),
               Divider(),
               TextButton(
                 onPressed: () async {

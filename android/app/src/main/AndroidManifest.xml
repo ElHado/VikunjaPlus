@@ -121,6 +121,15 @@
                 <action android:name="com.htc.intent.action.QUICKBOOT_POWERON"/>
             </intent-filter>
         </receiver>
+        <shortcut
+            android:shortcutId="quick_add"
+            android:label="New Task"
+            android:icon="@drawable/ic_launcher_foreground">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:scheme="vikunja-flutter" android:host="quick-add"/>
+            </intent-filter>
+        </shortcut>
     </application>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
 </manifest>
