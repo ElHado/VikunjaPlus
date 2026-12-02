@@ -5,4 +5,5 @@
     <string name="widget_empty">No tasks due</string>
     <string name="widget_add_task">Add Task</string>
         <string name="quick_add_shortcut">New Task</string>
+    <string name="quick_add_type">ADD_NEW_TASK</string>
     </resources>

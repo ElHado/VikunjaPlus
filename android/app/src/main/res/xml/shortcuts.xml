@@ -7,7 +7,9 @@
         android:shortcutLongLabel="@string/quick_add_shortcut"
         android:shortcutShortLabel="@string/quick_add_shortcut">
         <intent
-            android:action="android.intent.action.VIEW"
-            android:data="vikunja-flutter://quick-add" />
+            android:action="android.intent.action.INSERT"
+            android:type="@string/quick_add_type"
+            android:targetPackage="vikunjaplus.app"
+            android:targetClass="vikunjaplus.app.MainActivity" />
     </shortcut>
 </shortcuts>
