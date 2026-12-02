@@ -112,13 +112,6 @@ class VikunjaApp extends ConsumerWidget {
             '/': (context) => const InitPage(),
             '/login': (context) => const LoginPage(),
             '/home': (context) => const HomePage(),
-            '/quick-add': (context) {
-              Navigator.pushNamed(context, '/home');
-              ScaffoldMessenger.of(context).showSnackBar(
-                SnackBar(content: Text(AppLocalizations.of(context).quickAddHint)),
-              );
-              return const SizedBox.shrink();
-            },
           },
           builder: (context, child) {
             final locale = Localizations.localeOf(context);

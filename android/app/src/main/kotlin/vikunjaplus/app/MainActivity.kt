@@ -48,6 +48,12 @@ class MainActivity : FlutterActivity() {
                 channel.invokeMethod("open_add_task", intent.getStringExtra(Intent.EXTRA_TEXT))
             }
 
+            Intent.ACTION_VIEW -> {
+                if (intent.dataString?.startsWith("vikunja-flutter://quick-add") == true) {
+                    channel.invokeMethod("open_add_task", "")
+                }
+            }
+
             else -> {
             }
         }
@@ -75,6 +81,12 @@ class MainActivity : FlutterActivity() {
 
             Intent.ACTION_SEND if "text/plain" == type -> {
                 launchMethod = "open_add_task"
+            }
+
+            Intent.ACTION_VIEW -> {
+                if (intent.dataString?.startsWith("vikunja-flutter://quick-add") == true) {
+                    launchMethod = "open_add_task"
+                }
             }
 
             else -> {
