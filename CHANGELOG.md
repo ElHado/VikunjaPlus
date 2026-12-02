@@ -4,18 +4,18 @@ All notable changes to the **Vikunja+** project will be documented in this file.
 
 ---
 
-## [0.57.0] - 2026-10-28
+## [0.57.0] - 2026-12-02
 
 ### Added
 * **Notification Sound Hint:** Added a button and helper text in the notification settings explaining how to set a custom notification sound for high-priority tasks in Android system settings.
-* **GitHub-Style Contribution Heatmap:** New contribution graph in Task Analytics showing the last 365 days. Each cell represents a day, with color intensity indicating completed tasks. Scrollable horizontally with positioned month labels.
-* **doneAt Field:** Added support for the `done_at` timestamp from the Vikunja API, tracking when tasks were completed for more accurate analytics.
 
 ### Changed
-* **Language Selection:** Corrected shown languages – only Deutsch and English are now available in the settings.
+* **Corrected shown languages:** Removed all languages except Deutsch and English from the settings selection.
 
-### Changed
-* **Heatmap Layout:** Contribution grid now uses 7 rows (Mon–Sun) × 52 columns (weeks), growing from left (past) to right (present). Empty days are transparent to reduce visual clutter.
+## [0.56.0] - 2026-11-17
+
+### Added
+* **GitHub-Style Contribution Heatmap:** New contribution graph in Task Analytics showing the last 365 days. Each cell represents a day, with color intensity indicating completed tasks.
 
 ### Fixed
 * **Month Label Positioning:** Month labels are now correctly aligned over their respective grid columns instead of hardcoded.
