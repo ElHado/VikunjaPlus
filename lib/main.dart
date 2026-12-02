@@ -106,10 +106,7 @@ class VikunjaApp extends ConsumerWidget {
             GlobalWidgetsLocalizations.delegate,
             GlobalCupertinoLocalizations.delegate,
           ],
-          supportedLocales: const [
-            Locale('en'),
-            Locale('de'),
-          ],
+          supportedLocales: AppLocalizations.supportedLocales,
           initialRoute: '/',
           routes: {
             '/': (context) => const InitPage(),
