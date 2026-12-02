@@ -3,5 +3,6 @@
     <string name="widget_today">Today:</string>
     <string name="widget_overdue">Overdue:</string>
     <string name="widget_empty">No tasks due</string>
-    <string name="widget_add_task">Add a task</string>
-</resources>
+    <string name="widget_add_task">Add Task</string>
+        <string name="quick_add_shortcut">New Task</string>
+    </resources>
