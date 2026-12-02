@@ -4,6 +4,14 @@ All notable changes to the **Vikunja+** project will be documented in this file.
 
 ---
 
+## [0.57.0] - 2026-10-28
+
+### Added
+* **Android App Drawer Shortcut:** Added a "New Task" shortcut when long-pressing the app icon on Android for quick task creation.
+* **Notification Sound Hint:** Added a button and helper text in the notification settings explaining how to set a custom notification sound for high-priority tasks in Android system settings.
+
+---
+
 ## [0.56.0] - 2026-10-28
 
 ### Added
