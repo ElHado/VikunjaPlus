@@ -49,7 +49,8 @@ class MainActivity : FlutterActivity() {
             }
 
             Intent.ACTION_VIEW -> {
-                if (intent.dataString?.startsWith("vikunja-flutter://quick-add") == true) {
+                val dataString = intent.dataString
+                if (dataString != null && (dataString.contains("quick-add") || dataString.contains("quick_add"))) {
                     channel.invokeMethod("open_add_task", "")
                 }
             }
@@ -84,7 +85,8 @@ class MainActivity : FlutterActivity() {
             }
 
             Intent.ACTION_VIEW -> {
-                if (intent.dataString?.startsWith("vikunja-flutter://quick-add") == true) {
+                val dataString = intent.dataString
+                if (dataString != null && (dataString.contains("quick-add") || dataString.contains("quick_add"))) {
                     launchMethod = "open_add_task"
                 }
             }
