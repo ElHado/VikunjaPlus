@@ -5,5 +5,4 @@
     <string name="widget_empty">Keine Aufgaben fällig</string>
     <string name="widget_add_task">Aufgabe hinzufügen</string>
     <string name="quick_add_shortcut">Neue Aufgabe</string>
-    <string name="quick_add_type">ADD_NEW_TASK</string>
 </resources>

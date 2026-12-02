@@ -4,17 +4,10 @@ All notable changes to the **Vikunja+** project will be documented in this file.
 
 ---
 
-## [0.57.0] - 2026-10-28
-
-### Added
-* **Android App Drawer Shortcut:** Added a "New Task" shortcut when long-pressing the app icon on Android for quick task creation.
-* **Notification Sound Hint:** Added a button and helper text in the notification settings explaining how to set a custom notification sound for high-priority tasks in Android system settings.
-
----
-
 ## [0.56.0] - 2026-10-28
 
 ### Added
+* **Notification Sound Hint:** Added a button and helper text in the notification settings explaining how to set a custom notification sound for high-priority tasks in Android system settings.
 * **GitHub-Style Contribution Heatmap:** New contribution graph in Task Analytics showing the last 365 days. Each cell represents a day, with color intensity indicating completed tasks. Scrollable horizontally with positioned month labels.
 * **doneAt Field:** Added support for the `done_at` timestamp from the Vikunja API, tracking when tasks were completed for more accurate analytics.
 
