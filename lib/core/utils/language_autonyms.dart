@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 import 'package:intl/intl.dart';
 
 const Map<String, String> kLocaleAutonyms = <String, String>{
+  'de': 'Deutsch',
   'en': 'English',
   'it': 'Italiano',
   'pl': 'Polski',
